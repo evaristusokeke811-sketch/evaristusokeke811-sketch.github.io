@@ -1,8 +1,17 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.medyield.medquest",
-        "sha256_cert_fingerprints": ["E3:48:26:9E:BD:06:FC:92:06:66:D8:77:3E:40:F9:7B:CE:6B:5F:A6:A3:98:1C:AF:1B:44:28:93:4E:56:7F:23"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.medyield.medquest",
+      "sha256_cert_fingerprints": [
+        "E3:48:26:9E:BD:06:FC:92:06:66:D8:77:3E:40:F9:7B:CE:6B:5F:A6:A3:98:1C:AF:1B:44:28:93:4E:56:7F:23",
+        "06:DD:E2:8D:AB:49:8C:1D:9F:81:17:EE:3D:C2:60:79:E3:9B:15:2A:DF:2B:EA:A0:70:39:61:E3:1E:18:F2:41",
+        "B1:33:61:7D:3D:C6:6A:E8:23:3C:10:94:9E:64:CD:7A:97:79:8F:AD:81:85:D8:9E:7B:E3:50:CE:E7:B9:F2:2B",
+        "B0:37:DB:4E:99:0D:D5:EC:9A:21:DB:8D:92:5F:B9:88:11:D7:C8:17:05:01:6A:72:AA:3D:A2:8C:C6:C6:F0:9D"
+      ]
+    }
+  }
+]
