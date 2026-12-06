@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.medyield.medquest",
+        "sha256_cert_fingerprints": ["E3:48:26:9E:BD:06:FC:92:06:66:D8:77:3E:40:F9:7B:CE:6B:5F:A6:A3:98:1C:AF:1B:44:28:93:4E:56:7F:23"]
+      }
+    }]
